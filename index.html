@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141516">
+  <meta name="description" content="Inspect the silver flight suit, mechanical iris and film magazine of Monumental's Memory Splicer. An original 3D character study by AICANFEEL.">
+  <title>Memory Splicer — Monumental Character Archive</title>
+  <link rel="icon" href="data:,"><link rel="preload" href="assets/flight-stage.webp" as="image" media="(min-width:561px)" fetchpriority="high"><link rel="preload" href="assets/flight-mobile-stage.webp" as="image" media="(max-width:560px)" fetchpriority="high">
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <header class="top"><div class="wordmark">MONUMENTAL<span class="slash">/</span><span class="archive">Character archive</span></div><span class="credit">AICANFEEL</span></header>
+  <main>
+    <section class="heading" aria-labelledby="title"><div><span class="eyebrow"><i></i> Character study 06</span><h1 id="title">Memory <em>Splicer.</em></h1></div>
+      <div class="modes" aria-label="Viewer mode"><button id="studio" class="mode active" aria-pressed="true">Studio stills</button><button id="orbit" class="mode" aria-pressed="false"><span aria-hidden="true">⤾</span> Orbit model</button></div>
+    </section>
+    <figure class="exhibit">
+      <div id="stage" class="stage">
+        <picture><source id="phonePhoto" media="(max-width:560px)" srcset="./assets/flight-mobile-stage.webp"><img id="photo" src="./assets/flight-stage.webp" alt="Full flight pose of the silver Memory Splicer astronaut, with a cinema-camera helmet and amber film trailing from the back." fetchpriority="high"></picture>
+        <div id="viewport" hidden></div>
+        <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="status" id="status" role="status" hidden></div>
+        <div class="stage-actions"><a id="fullImage" href="./assets/flight.webp" target="_blank" rel="noopener" aria-label="Open the full-size studio image">Full size ↗</a><button id="transport" hidden aria-pressed="false">Run film</button><button id="spin" hidden aria-pressed="false">Auto-rotate</button><button id="reset" hidden>Reset view</button></div>
+      </div>
+      <figcaption><span id="caption">Full flight pose</span><span id="hint">Studio photograph of the 3D model</span></figcaption>
+    </figure>
+    <nav id="shots" class="shots" aria-label="Inspection views">
+      <button class="shot active" data-shot="flight" aria-pressed="true"><img src="./assets/flight-thumb.webp" alt=""><span>Flight pose</span></button>
+      <button class="shot" data-shot="helmet" aria-pressed="false"><img src="./assets/helmet-thumb.webp" alt=""><span>Iris helmet</span></button>
+      <button class="shot" data-shot="reel" aria-pressed="false"><img src="./assets/reel-thumb.webp" alt=""><span>Film magazine</span></button>
+      <button class="shot" data-shot="suit" aria-pressed="false"><img src="./assets/suit-thumb.webp" alt=""><span>Pressure suit</span></button>
+      <button class="shot" data-shot="film" aria-pressed="false"><img src="./assets/film-thumb.webp" alt=""><span>Archive film</span></button>
+    </nav>
+    <footer><p>Original character study by AICANFEEL for Monumental Streams.</p><div><a href="./assets/portrait.webp" target="_blank" rel="noopener">Studio portrait ↗</a><a href="./assets/memory-splicer.glb" download>Download 3D model ↓</a><a href="./credits.html">Credits</a></div></footer>
+  </main>
+  <script type="module" src="studio.js"></script>
+</body></html>
